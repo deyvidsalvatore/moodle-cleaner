@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Moodle Activity Cleaner",
+  "version": "1.0",
+  "description": "Remove ou restaura atividades ocultas do Moodle.",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://moodle.softexpe.org.br/course/view.php?id=*"],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "48": "icons/icon.png"
+  }
+}
